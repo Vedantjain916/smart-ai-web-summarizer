@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Smart AI Web Summarizer",
+  "version": "1.0",
+  "description": "An AI-powered web summarizer and chatbot.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "index.html"
+  },
+  "background": {
+    "service_worker": "assets/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["assets/content.js"]
+    }
+  ]
+}
